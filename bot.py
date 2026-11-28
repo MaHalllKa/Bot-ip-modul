@@ -9,8 +9,8 @@ from aiogram.types import Message, FSInputFile
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
-BOT_TOKEN = "ВАШ_ТОКЕН_ЗДЕСЬ"
-MANAGER_CHAT_ID = 123456789          # <-- chat_id менеджера (число)
+BOT_TOKEN = "8951849770:AAHiRrnLURX5u8J1FzZK86a7YuWqIF9kiTg"
+MANAGER_CHAT_ID = 1003996623          # <-- chat_id менеджера (число)
 PDF_PATH = Path("catalog.pdf")
 
 logging.basicConfig(level=logging.INFO)
