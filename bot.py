@@ -10,7 +10,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
 BOT_TOKEN = "8951849770:AAHiRrnLURX5u8J1FzZK86a7YuWqIF9kiTg"
-MANAGER_CHAT_ID = 1003996623          # <-- chat_id менеджера (число)
+MANAGER_CHAT_ID = 1793704120          # <-- chat_id менеджера (число)
 PDF_PATH = Path("catalog.pdf")
 
 logging.basicConfig(level=logging.INFO)
