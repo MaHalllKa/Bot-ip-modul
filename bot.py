@@ -41,7 +41,8 @@ async def cmd_start(message: Message):
     # 1) Отправляем приветствие и файл пользователю
     await message.answer(
         f"Привет, {user.first_name}!\n\n"
-        "Держи каталог товаров в PDF 👇"
+        "На связи команда Ip-modul"
+        "Держи каталог домов в PDF 👇"
     )
 
     if not PDF_PATH.exists():
